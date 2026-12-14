@@ -519,3 +519,24 @@ h3{ font-size:1.3rem; }
 @media (max-width:860px){
   .crosspromo-inner{ padding-block:72px; }
 }
+
+/* ---------- Booking: two-column layout with promo graphic ---------- */
+.crosspromo-bg img{ object-position:center; }
+
+.booking-grid{
+  display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr);
+  gap:64px; align-items:center;
+}
+.booking-copy h2{ margin-bottom:16px; }
+.booking-copy .booking-lead{ max-width:52ch; margin-inline:0; }
+.booking-cta{ margin-top:40px; }
+.booking-media img{
+  display:block; width:100%; max-width:420px; height:auto;
+  margin-inline:auto; border-radius:var(--radius);
+  box-shadow:0 20px 44px oklch(0.3 0.03 240 / .12);
+}
+
+@media (max-width:860px){
+  .booking-grid{ grid-template-columns:1fr; gap:44px; }
+  .booking-media img{ max-width:340px; }
+}
