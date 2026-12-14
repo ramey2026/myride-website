@@ -483,3 +483,39 @@ h3{ font-size:1.3rem; }
   .faq-answer-inner{ padding-left:8px; }
   .faq-num{ display:none; }
 }
+
+/* ---------- Winery cross-promo band ---------- */
+.crosspromo{ position:relative; overflow:hidden; color:#fff; }
+.crosspromo-bg{ position:absolute; inset:0; }
+.crosspromo-bg img{ width:100%; height:100%; object-fit:cover; }
+.crosspromo-overlay{
+  position:absolute; inset:0;
+  background:linear-gradient(100deg,
+    oklch(0.22 0.02 245 / .88) 0%,
+    oklch(0.25 0.02 245 / .70) 55%,
+    oklch(0.28 0.02 245 / .45) 100%);
+}
+.crosspromo-inner{
+  position:relative; z-index:1;
+  padding-block:96px; max-width:760px;
+}
+.crosspromo-eyebrow{
+  font:700 .82rem/1 var(--font-body); letter-spacing:.22em; text-transform:uppercase;
+  color:var(--accent-2); margin-bottom:18px;
+}
+.crosspromo h2{ color:#fff; margin-bottom:18px; }
+.crosspromo-copy{
+  font-size:1.08rem; line-height:1.7;
+  color:oklch(0.93 0.01 240); max-width:52ch; margin-bottom:36px;
+}
+
+/* Green button variant (winery brand tie-in) */
+.btn-green{ background:var(--p-green); color:var(--p-ink); }
+.btn-green:hover{ background:var(--p-green-deep); color:#fff; transform:translateY(-2px); }
+
+/* Final booking CTA spacing (no embedded widget) */
+.booking-cta{ margin-top:36px; }
+
+@media (max-width:860px){
+  .crosspromo-inner{ padding-block:72px; }
+}
